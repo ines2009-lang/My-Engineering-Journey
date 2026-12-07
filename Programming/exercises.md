@@ -1,41 +1,79 @@
 
-# 💻 Programming Practice
+# 💻 Algorithms and Programming
 
-This file contains some basic algorithm exercises that I'm learning.
+This section documents my learning journey in algorithms, logical thinking, and programming fundamentals.
 
-## Exercise 1: Check Even or Odd
+## 1. Introduction to Algorithms
 
-**Goal:** Determine whether a number is even or odd.
+An algorithm is a finite sequence of clear instructions used to solve a problem.
+
+### Main Characteristics
+- Clear and unambiguous instructions.
+- A defined beginning and ending.
+- Finite number of steps.
+- Produces the expected result.
+
+## 2. Basic Algorithm Structures
+
+### Sequential Structure
+Instructions are executed one after another.
+
+### Conditional Structure
+Used to make decisions.
 
 ```text
-Read N
-
-If N MOD 2 = 0 Then
-    Write "Even"
+If Condition Then
+    Instruction 1
 Else
-    Write "Odd"
+    Instruction 2
 End If
 ```
 
-## Exercise 2: Calculate an Average
+### Repetition Structure
+Used to repeat instructions.
 
-**Goal:** Calculate the average of three numbers.
+- FOR
+- WHILE
+- REPEAT UNTIL
 
-```text
-Read A, B, C
+## 3. Variables and Data Types
 
-Average = (A + B + C) / 3
+- Integer
+- Real
+- Character
+- String
+- Boolean
 
-Write Average
-```
+## 4. Input and Output
 
-## What I'm Learning
+- READ: receives information from the user.
+- WRITE: displays information.
 
-- Variables and data types
-- Conditions (If / Else)
-- Arithmetic operations
-- Writing algorithms step by step
+## 5. Operators
+
+- Arithmetic: +, -, *, /, MOD
+- Comparison: =, <, >, <=, >=
+- Logical: AND, OR, NOT
+
+## 6. Algorithm Practice
+
+Some problems I practise:
+
+- Checking whether a number is even or odd.
+- Calculating the average of several numbers.
+- Finding the largest of three numbers.
+- Calculating a factorial.
+- Generating multiplication tables.
+- Calculating the sum of numbers using loops.
+
+## 7. My Learning Goals
+
+- Develop logical thinking.
+- Understand algorithm structures.
+- Improve problem-solving skills.
+- Learn to design flowcharts.
+- Translate algorithms into programming languages.
 
 ---
 
-*Learning something new every day!*
+*Learning to think logically, one algorithm at a time.*
